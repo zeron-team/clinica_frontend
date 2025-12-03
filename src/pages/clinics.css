@@ -1,0 +1,340 @@
+/* ================================
+   Página de Clínicas
+   (estilos scoped a .clinics-page)
+================================ */
+
+.clinics-page {
+  padding: 24px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  color: #0f172a;
+}
+
+/* Fondo suave tipo SaaS */
+body {
+  background: radial-gradient(circle at top left, #e0f2fe 0, transparent 50%),
+    radial-gradient(circle at bottom right, #e5e7eb 0, #f3f4f6 60%);
+}
+
+/* ================================
+   Header
+================================ */
+
+.app-page-header.clinics-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.clinics-header-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.clinics-header-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f9fafb;
+  box-shadow: 0 12px 20px -12px rgba(37, 99, 235, 0.7);
+}
+
+.clinics-header-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.clinics-header h1 {
+  font-size: 1.7rem;
+  font-weight: 650;
+  margin: 0 0 4px;
+}
+
+.clinics-header p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.clinics-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Pills (role, count) */
+
+.pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pill-role {
+  background: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.2);
+  color: #1d4ed8;
+}
+
+.pill-count {
+  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(34, 197, 94, 0.25);
+  color: #15803d;
+}
+
+/* ================================
+   Cards
+================================ */
+
+.clinics-card.app-card {
+  border-radius: 14px;
+  padding: 20px 22px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 18px 35px -28px rgba(15, 23, 42, 0.8);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+}
+
+.clinics-card + .clinics-card {
+  margin-top: 18px;
+}
+
+.clinics-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.clinics-card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.clinics-card-subtitle {
+  display: block;
+  font-size: 0.82rem;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+/* ================================
+   Alertas
+================================ */
+
+.app-alert {
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-alert-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* ================================
+   Formularios
+================================ */
+
+.form-grid.clinics-form-grid {
+  display: grid;
+  gap: 14px 18px;
+}
+
+@media (min-width: 900px) {
+  .form-grid.clinics-form-grid {
+    grid-template-columns: 2fr 3fr 2fr;
+    align-items: flex-start;
+  }
+
+  .clinics-form-field--wide {
+    grid-column: span 2;
+  }
+
+  .clinics-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 4px;
+  }
+}
+
+.clinics-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+  color: #4b5563;
+}
+
+.form-input,
+.form-textarea,
+select.form-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  color: #111827;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    transform 0.05s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+select.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.06),
+    0 8px 18px -16px rgba(37, 99, 235, 0.7);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.clinics-help-text {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* ================================
+   Botones
+================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease, box-shadow 0.15s ease, transform 0.06s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 14px 24px -18px rgba(37, 99, 235, 0.9);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0284c7, #1d4ed8);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+  box-shadow: none;
+  transform: none;
+}
+
+.btn-outline-danger {
+  background: #ffffff;
+  color: #b91c1c;
+  border-color: #fecaca;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
+
+.btn-outline-danger:hover {
+  background: #fee2e2;
+}
+
+/* ================================
+   Tabla
+================================ */
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.app-table.clinics-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.app-table.clinics-table thead {
+  background: #f9fafb;
+}
+
+.app-table.clinics-table th,
+.app-table.clinics-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.app-table.clinics-table th {
+  font-weight: 600;
+  font-size: 0.78rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.app-table.clinics-table tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+.clinics-table-name {
+  font-weight: 500;
+  color: #111827;
+}
+
+.clinics-table-description {
+  max-width: 360px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ================================
+   Estados vacíos
+================================ */
+
+.clinics-empty-text {
+  font-size: 0.9rem;
+  color: #6b7280;
+}

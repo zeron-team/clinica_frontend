@@ -1,0 +1,36 @@
+/* Estructura general: sidebar + contenido */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #020617; /* fondo base oscuro para el layout */
+}
+
+/* Columna derecha (header + main + footer) */
+.app-shell-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100vh;
+  background: #eef2f7; /* similar al fondo que se ve en tus capturas */
+}
+
+/* Área scrollable del contenido */
+.app-shell-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Contenedor interno: acá damos el margen/padding */
+.app-shell-inner {
+  width: 100%;
+  max-width: 1280px;      /* opcional para no tener contenido TAN ancho */
+  margin: 1.5rem auto;    /* margen arriba/abajo + centrado horizontal */
+  padding: 1.5rem 1.75rem;/* espacio interno respecto al borde */
+  box-sizing: border-box;
+}
+
+/* Si querés que el header tenga el mismo padding horizontal,
+   podrías usar algo así (ajustá según tu Header actual): */
+.app-header {
+  padding: 0 1.75rem;
+}
